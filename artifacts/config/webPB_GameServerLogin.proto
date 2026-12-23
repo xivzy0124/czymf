@@ -1,0 +1,91 @@
+syntax = "proto3";
+
+// Reconstructed from org.czymf.privateclient.GeneratedConfig#WEB_SCHEMA
+// Wire types observed by PrivateGateway.decode: 0=varint (int/bool/enum), 2=length-delimited (string/message), 1/5=fixed (skipped)
+// Field names keep the original spelling (some are non-standard proto field names).
+
+message webPB_GameServerLogin {
+  int32 /* enum ServerStatus */ status = 1;
+  bool LineUpServer = 2;
+  string serverIP = 3;
+  int32 port = 4;
+  int64 serverTime = 5;
+  string password = 6;
+  repeated string headlinePics = 7;
+  int32 blackListStatus = 8;
+  int32 resVersion = 9;
+  string buildServerUrl = 10;
+  int32 /* enum RootCheckResult */ rootTatus = 11;
+  string appVersion = 12;
+  bool isSimple = 13;
+  string fullUrl = 14;
+  string versionDebugLua = 15;
+  repeated webPB_BuildingServer buildingServers = 16;
+  repeated WebPB_ActivityPanel ActivityPanel = 17;
+  int32 messageId = 18;
+  int64 endTime = 19;
+  string musicServerUrl = 20;
+  int32 isGreen = 21;
+  int32 isAuthentication = 22;
+  string GreenServerKey = 23;
+  repeated webPB_RoleSale_Class RoleSale = 24;
+  string sdkRespData = 25;
+}
+
+message webPB_BuildingServer {
+  int32 serverid = 1;
+  string buildingserver = 2;
+}
+
+message WebPB_ActivityPanel {
+  int32 /* enum WebPB_ActivityPanel_Tab_Type */ ActivityPanel_Tab_Type = 1;
+  int32 Id = 2;
+  string Name = 3;
+  int64 EndTime = 4;
+  int32 index = 5;
+  repeated string HeadlinePics = 6;
+  WebPB_ServerNotice_Class ServerNotice = 7;
+  int32 ActivityPanel_Type = 8;
+  repeated WebPB_HeadlinePics HeadlinePicsList = 9;
+}
+
+message WebPB_ServerNotice_Class {
+  int32 noticeid = 1;
+  string title = 2;
+  string info = 3;
+  int32 index = 4;
+  int64 startTime = 5;
+  int32 Code = 6;
+  string Msg = 7;
+  string picture = 8;
+  repeated WebPB_ServerNotice_title_Class titles = 9;
+}
+
+message WebPB_ServerNotice_title_Class {
+  int32 id = 1;
+  string title = 2;
+  int32 index = 3;
+  repeated WebPB_ServerNotice_info_Class infos = 4;
+}
+
+message WebPB_ServerNotice_info_Class {
+  int32 id = 1;
+  string title = 2;
+  int32 index = 3;
+  string cdnpath = 4;
+}
+
+message WebPB_HeadlinePics {
+  string ImgUrl = 1;
+  string Url = 2;
+  int32 Index = 3;
+}
+
+message webPB_RoleSale_Class {
+  int64 pid = 1;
+  int32 status = 2;
+  int32 serverid = 3;
+  int32 sex = 4;
+  int64 time = 5;
+  string name = 6;
+}

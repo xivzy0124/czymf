@@ -1,0 +1,20 @@
+# 大文件与本地环境
+*.apk
+*.so
+*.dex
+*.zip
+*.tar.gz
+*.tgz
+node_modules/
+.tools/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 临时/本地输出
+tmp/
+*.log
+*.bak
+.env

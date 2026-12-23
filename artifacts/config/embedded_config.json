@@ -1,0 +1,484 @@
+{
+ "serverinfo_static_fields": [
+  {
+   "name": "CurUserName",
+   "type": "string"
+  },
+  {
+   "name": "CurAccountID",
+   "type": "long"
+  },
+  {
+   "name": "GameRoleID",
+   "type": "string"
+  },
+  {
+   "name": "LastGameRoleID",
+   "type": "string"
+  },
+  {
+   "name": "IsCheckLoginOver",
+   "type": "bool"
+  },
+  {
+   "name": "NeedAllLoginStep",
+   "type": "bool"
+  },
+  {
+   "name": "PassWord",
+   "type": "string"
+  },
+  {
+   "name": "ServerTime",
+   "type": "long"
+  },
+  {
+   "name": "IsInGameWorld",
+   "type": "int"
+  },
+  {
+   "name": "AccountPassWordStatusType",
+   "type": "int"
+  },
+  {
+   "name": "StrPassWordKey",
+   "type": "string"
+  },
+  {
+   "name": "isrestrictednew",
+   "type": "int"
+  },
+  {
+   "name": "isrestrictedold",
+   "type": "int"
+  },
+  {
+   "name": "isphonebind",
+   "type": "int"
+  },
+  {
+   "name": "isnewaccount",
+   "type": "int"
+  },
+  {
+   "name": "ismaskphone",
+   "type": "int"
+  },
+  {
+   "name": "restrictedTimestamp",
+   "type": "long"
+  },
+  {
+   "name": "restrictedKey",
+   "type": "string"
+  },
+  {
+   "name": "checkAccountStr",
+   "type": "string"
+  },
+  {
+   "name": "AccountPassWordTimeStamp",
+   "type": "long"
+  },
+  {
+   "name": "CurrentServerMaskID",
+   "type": "string"
+  },
+  {
+   "name": "CurrentServerID",
+   "type": "string"
+  },
+  {
+   "name": "CurrentServerName",
+   "type": "string"
+  }
+ ],
+ "webapi_static_fields": [
+  {
+   "name": "IsUsingShopProto",
+   "type": "bool"
+  }
+ ],
+ "methods": [
+  {
+   "name": "IronU.IronU$$SocketConnect"
+  },
+  {
+   "name": "IronU.IronU$$BreakConnect"
+  },
+  {
+   "name": "IronU.NetMgr$$Connect"
+  },
+  {
+   "name": "IronU.NetMgr$$BreakConnect"
+  },
+  {
+   "name": "IronU.NetSocket$$CheckMsgIndex"
+  },
+  {
+   "name": "IronU.NetSocket$$Disconnect"
+  },
+  {
+   "name": "IronU.ServerInfo$$SetAccountID"
+  },
+  {
+   "name": "IronU.ServerInfo$$SetCurUserName"
+  },
+  {
+   "name": "IronU.ServerInfo$$SetServerTimePass"
+  }
+ ],
+ "isolation_hooks": [
+  {
+   "name": "IronU.StartWebRequestFactory$$RequestRoleReturn"
+  },
+  {
+   "name": "IronU.ServerInfo$$QuestHeartLogic"
+  },
+  {
+   "name": "IronU.ServerInfo$$UploadRoleInfo"
+  },
+  {
+   "name": "IronU.ServerInfo$$UploadRoleInfo"
+  },
+  {
+   "name": "IronU.ServerInfo$$UploadRoleInfo"
+  },
+  {
+   "name": "IronU.ServerInfo$$UploadRoleInfo"
+  },
+  {
+   "name": "IronU.WebAPIRequest$$_ShopBuyUsingProto"
+  },
+  {
+   "name": "IronU.WebAPIRequest$$Send"
+  }
+ ],
+ "routing_hooks": [
+  {
+   "name": "IronU.WebAPIRequest$$StartRequestWebApi"
+  },
+  {
+   "name": "IronU.WebAPIRequest$$StartRequestPostWebApi"
+  },
+  {
+   "name": "IronU.WebAPIRequest$$StartRequestPostData"
+  },
+  {
+   "name": "IronU.WebAPIRequest$$StartRequest"
+  }
+ ],
+ "payment_hooks": [
+  {
+   "name": "SDKInterface$$toSDK_ZhiFu"
+  }
+ ],
+ "instant_payment_hooks": [
+  {
+   "name": "DianQuanList$$<onStartRequestZhiFuGetOrder>b__20_0"
+  },
+  {
+   "name": "DianQuanList2$$<onStartRequestZhiFuGetOrder>b__20_0"
+  }
+ ],
+ "lua_sha256": "5acf70a7971de70dcec95f8fd1816612951c2d19f13a81fec917f4817591f807",
+ "resource_lua_sha256": "cde52951f83b563b9112815b2d1f458468f33edc9ca8a2e1946f8503667369e8",
+ "shop_lua_sha256": "8b32b69503cd32810dad8ca9bc9d840d690fa8c2c1a82f9e7ca46db4f461c98a",
+ "shop_render_lua_sha256": "363054ff28f3663c5f31e293354e01b941afe2ec23c9862098aadd64da1bf49b",
+ "motion_areas_actions": "native-swim-sync-areas-actions-v1",
+ "mail_attachments": "pooled-attachments-and-cold-atlas-v1",
+ "observer_motion": "native-frame-interpolation-v4",
+ "mobile_frame_cap_fps": 120,
+ "frame_rate_policy": {
+  "version": 1,
+  "native_key": "HeighFPS",
+  "low": 30,
+  "medium": 90,
+  "high": 120,
+  "selection": "native-settings",
+  "save_on_change": true
+ },
+ "buff_charge_guard_version": 1,
+ "facility_owner_presentation_version": 1,
+ "cast_motion_lifecycle_version": 1,
+ "mobile_layout_persistence_version": 2,
+ "remote_render_scratch_version": 1,
+ "home_shield_clock": 21,
+ "channel_consistency": 28,
+ "charge_resources": 32,
+ "android_static_method_binding": 40,
+ "mobile_exchange": 35,
+ "storage_buff_lifecycle": 36,
+ "layout_gun": 37,
+ "native_resource_bridge": 40,
+ "potential_water_lifecycle": 42,
+ "tribe_lifecycle": 51,
+ "mobile_plan_portability": 51,
+ "mount_pet_presentation": 59,
+ "motion_water": 63,
+ "buff_ui_frame72": {
+  "version": 72,
+  "diagnostic": "performance_events.log",
+  "realBuffsAndAllOtherModulesRetained": true
+ },
+ "resource_hotpath83": {
+  "module_sha256": "7b2bdaf04d90ba14a0bdf93ffd88c8f87c30f9cb0b26e6ed36aeee4ab16c047f",
+  "onlyIdenticalPendingPersistentRequestsCoalesced": true,
+  "allNativeEffectsAndControlsKept": true,
+  "boundedResourceAndChargeDiagnostics": true,
+  "measuredFps": false
+ },
+ "buff_lifecycle85": {
+  "moduleSha256": "8362dcdeab9ff795406dcab2fc8af3a4031d3bc107b4a6ab3dcb074bd6629a52",
+  "lua51MessageForwarding": true,
+  "emptyHolderCacheInvalidation": true,
+  "nativeMembershipAndTimerSemanticsKept": true
+ },
+ "mount_identity86": {
+  "petToNpcMapped": true,
+  "nativeReuseRetained": true,
+  "realMountSkinChangesRetained": true,
+  "measuredFps": false
+ },
+ "model_paths86": {
+  "moduleSha256": "72fa6061f3f8034a1fb0696ebb46ee1a3e8112b59a4c090d30d52a498c6b4941",
+  "ordinaryAsyncCallbacksMeasured": true,
+  "existingFrameSinkReused": true,
+  "noNewGameplayRequests": true,
+  "gpuMeasured": false
+ },
+ "outfit_batch86": {
+  "moduleSha256": "6c50e9f852d716321754039dca4c11c454dc5b95661da20192a19a84e4ee8d94",
+  "sameNoticeOnly": true,
+  "trueChangesAndStandaloneRefreshesKept": true,
+  "measuredFps": false
+ },
+ "charge_resource_owner90": {
+  "sha256": "92295c6c678d9a3efafb6757f8d1ab08d289489bae215dd160af06cb969ee21e",
+  "replaces": [
+   "chargeResources32",
+   "chargeLifecycle88"
+  ],
+  "nativeCallbackValueRebound": true,
+  "oneResourceSlotPerWorker": true,
+  "noNewTimerOrInputRequests": true,
+  "reusedExistingDiagnosticDrain": true,
+  "fpsMeasured": false
+ },
+ "ride_identity91": {
+  "nativeRideTidDomain": "pet-template",
+  "realFactoryChainVerified": true,
+  "newTimers": false,
+  "serverChange": false,
+  "clientExecuted": false
+ },
+ "treasureGuide103": {
+  "release": 103,
+  "moduleSha256": "ed4fbca1edbda9a25393e3627de352a04ec718e09253b24cb2b976d79f9ddfe1",
+  "nativeParameters": {
+   "trigger": "SimpleAction",
+   "integer": "ActionParam",
+   "point": 2,
+   "dig": 4
+  },
+  "originalAssetsVerified": "F:\\czymfHost\\server-next\\artifacts\\local\\treasure-guide-animation-20261208-103\\evidence\\verified-guide-assets103-final.json",
+  "animationAckRequest": 553,
+  "capabilityType": 1030,
+  "finishedType": 1031,
+  "nativeControllerFieldsUncommented": true,
+  "noPerFrameHooksOrPollingTimers": true,
+  "oneActiveGuideWithLateCallbackOwnership": true,
+  "nativeSceneAnimationsNotYetManuallyAccepted": true
+ },
+ "hookComposition105": {
+  "Release": 105,
+  "Scope": "Explicit ancestry prevents cooperating installers from recursively wrapping each other; functional consumers, native reload and reverse restoration retained",
+  "RegistrySha256": "cc1c6db20ea00487855f0d1bb99621613436b4e02d796bfa86d465049851c0ec",
+  "SessionSha256": "464074e8d9ce251aaf4bbbd41ec18901958175d63c53a6511d788ed11f2bbeec",
+  "DiagnosticSha256": "50f7b6732bee934b8814ce69285d0bc0432de53cab561e34d9484490df8f0153",
+  "NoEffectDisabled": true,
+  "NoGameplayTimingChanged": true
+ },
+ "mountedCharge107": {
+  "Release": 107,
+  "Base": 105,
+  "CorrectsWithdrawnRelease": 106,
+  "ModuleSha256": "008fef69f61460a69357e5f8b62ad9ea44fdeb3f5690b5233c46350dc717326d",
+  "StaticBindingSha256": "290b4f1d413ed7b4667fd68ca006592ea9c03cfa6347c25558d9e12a1058268c",
+  "UnityClassStaticMethodBoundThroughRegisteredMethodTable": true,
+  "NoPropertySetterOverwritten": true,
+  "Keeps106MountedMaterialAndLoadFixes": true,
+  "FpsMeasured": false
+ },
+ "treasure108": {
+  "Release": 108,
+  "Base": 107,
+  "SingleOriginalTreasureAnimation": true,
+  "ModuleSha256": "f5609e7d23cd39be67850dd4eaf63894f22a78da30ad834c286ae5ae2b53abb8",
+  "Keeps107MountedAndChargeFixes": true,
+  "ManualScentOnly": true,
+  "NoScentUseConsumesOne": true,
+  "GameClientUsed": false,
+  "FpsMeasured": false
+ },
+ "inventoryCounts109": {
+  "Release": 109,
+  "Base": 108,
+  "ModuleSha256": "ace04b3701d608b6fcbf9c971499350c9ee0077cf3cb2985f1ff64613cfa0025",
+  "CanonicalBagCounts": true,
+  "EventDrivenMaterialRefresh": true,
+  "PerFrameBagScan": false,
+  "ServerAuthorityUnchanged": true,
+  "PlayerManualAcceptance": "pending"
+ },
+ "cookingOutput110": {
+  "Release": 110,
+  "Base": 109,
+  "ModuleSha256": "6e1f8c93eca5d2ebb42d8ad947129b8a1c8a067a075cec29b5e7ec3558d9bf8b",
+  "MissingNative185CookingReceiverRestored": true,
+  "OriginalCookingClaim9Preserved": true,
+  "NoLocalGrant": true,
+  "PerFrameScan": false,
+  "ManualAcceptance": "pending"
+ },
+ "frameAttribution111": {
+  "Release": 111,
+  "Base": 110,
+  "ModuleSha256": "a3a54219a72e1f35ba048b423b21f0b37391087f8a7bab6dd106b1d84a9a58d6",
+  "ObserveComplete104And185": true,
+  "ObserveEngineFocusTargetAndAvailableGcOnSlowFrame": true,
+  "MaxGapRecordsPerWindow": 12,
+  "PerFrameCollectionScan": false,
+  "ClientFpsRootCauseConfirmed": false,
+  "ManualAcceptance": "pending"
+ },
+ "petRepairRates112": {
+  "clientRelease": 112,
+  "serverRelease": 137,
+  "base": 111,
+  "highPermille": 750,
+  "lowPermille": 50,
+  "moduleSha256": "feb33d4c6752f377d77e90ccdf00d6b6da1b40a291a75d2423277d502d25c129",
+  "UIProjectionOnly": true,
+  "CostumeScaleTransition": true,
+  "CollisionGeometryChanged": false,
+  "PerFrameScan": false,
+  "ManualAcceptance": "pending-user-manual"
+ },
+ "worldCombat113": {
+  "clientRelease": 113,
+  "serverRelease": 138,
+  "base": 112,
+  "moduleSha256": "5340ff571d3027016ac9874d9548016d3dcbe9653e79408032ffbb625ac5c720",
+  "CoreEffect2190": "original Heart trajectory; no generic energy replacement",
+  "OwnerPortalTaxUi": true,
+  "TradingAreaFinalAuthority": true,
+  "KnownHomeTradingSkin": 8109,
+  "NewPerFrameSceneScan": false,
+  "ManualAcceptance": "pending-user-manual"
+ },
+ "clientPerformance114": {
+  "clientRelease": 114,
+  "serverRelease": 139,
+  "base": 113,
+  "ReviewedModuleCount": 5,
+  "InventoryCountAuthorityRetained": true,
+  "InventoryUiCoalescedOnly": true,
+  "CookingClaimAuthorityRetained": true,
+  "PetRepairRatesUnchanged": true,
+  "CostumeVisualNativeCallsRetained": true,
+  "EnergyTwinAndPortal113Unchanged": true,
+  "NoEffectsDisabled": true,
+  "NoNewPerFrameSceneScan": true,
+  "ObservedFpsImprovement": false,
+  "ManualAcceptance": "pending-user-manual"
+ },
+ "gameplayChain115": {
+  "clientRelease": 115,
+  "serverRelease": 140,
+  "base": 114,
+  "moduleSha256": "737ccd55c80b221631347476a423be65c17d369dca73e054446417b7e04d6a2c",
+  "MountEvolutionOverlayIsolation": true,
+  "NoModelRebuildOnFeedUpdates": true,
+  "CommittedCriticalFeedTip": true,
+  "OreBreakVisualOnly": true,
+  "MaximumOreSnapshots": 8,
+  "SnapshotLifetimeSeconds": 2,
+  "MaximumShardsPerReaction": 16,
+  "ShardLifetimeSeconds": 3,
+  "NoNewPerFrameScan": true,
+  "ManualAcceptance": "pending-user-manual"
+ },
+ "mapRoster116": {
+  "clientRelease": 116,
+  "serverRelease": 141,
+  "base": 115,
+  "evolutionModuleSha256": "fc02966840da73145c632a9a91f47db8c58adf8d2ec94ce9fd08a1afb8584ffc",
+  "mapModuleSha256": "43457a8de8a79eddbb1482df78596420abab74a9ce363f2f0b0ebb18cf71bca3",
+  "NativeRosterHandlerAlwaysRuns": true,
+  "OnlyHiddenDetailPaintDeferred": true,
+  "ScopedMapLineRequest": true,
+  "AllLineAvailabilityPreserved": true,
+  "CancelSupersededIconQueueOnly": true,
+  "NoGameplayPacketsDropped": true,
+  "SameFrameDuplicateFogOnly": true,
+  "ManualAcceptance": "pending-user-manual"
+ },
+ "worldUi117": {
+  "clientRelease": 117,
+  "serverRelease": 142,
+  "base": 116,
+  "rosterUsesWireType": true,
+  "rosterDiagnosticsIncludeWireAndModel": true,
+  "mineralDeathPresentationOncePerAliveLife": true,
+  "removeSyntheticSafetyBuff1900000001": true,
+  "tradingPolicyBootstrapSha256": "64e2a19f05ace36b11495d085c672d152e4ec230ba1780e4878e5c4b15253a94",
+  "nativeHttpPolicyRefresh": true,
+  "publicMarketForbidsRideAndPet": true,
+  "manualAcceptance": "pending-user-manual"
+ },
+ "mountUi118": {
+  "clientRelease": 118,
+  "serverRelease": 143,
+  "base": 117,
+  "moduleSha256": "8b8d5412ddaaf07d224080151e3a506b94b088dfbb3ae11517cd5864e82a43ca",
+  "nativeWorkerFindAndActiveSelf": true,
+  "firstModelAutoSelectSetsRebuildFlag": true,
+  "latestFeedStateInsteadOfCapturedObject": true,
+  "oneInitialConfirmationPerPetStage": true,
+  "evolutionFullSnapshotRetainsModalUiOwnership": true,
+  "noGameDataPacketsDropped": true,
+  "manualAcceptance": "pending-user-manual"
+ },
+ "companionCooking119": {
+  "clientRelease": 119,
+  "serverRelease": 147,
+  "base": 118,
+  "mountModuleSha256": "c62288fba5db9f8437783363f7ee6e5ec37ace265821352cde934e995e710984",
+  "cookingModuleSha256": "73fcfea6e462d8a016729b4850de6dd263fb5b13eba4f18e78a9fb8a2ffb32f1",
+  "liveNativeCallbackRegistryRebound": true,
+  "committedLifecycleOnly": true,
+  "nativeSuccessModelAndAnimation": true,
+  "retiredModelClearedBeforeNewSelection": true,
+  "quickOutputNotDrawnInBackgroundDescription": true,
+  "claimOnly185ConfirmedOutput": true,
+  "boundedDiagnosticSegments": 2,
+  "allOther118BytesRetained": true,
+  "manualAcceptance": "pending-user-manual"
+ },
+ "realmSelection120": {
+  "realms": [
+   1,
+   2
+  ],
+  "identityAuthority": "primary",
+  "loginOrigin": "http://10.126.126.1:25200",
+  "gameEndpoints": {
+   "1": 25099,
+   "2": 25199
+  },
+  "baseClient": 119,
+  "gameplayLuaUnchanged": false,
+  "onlyTwoAuthoredPolicyUrlsRoutedByActiveRealm": true
+ }
+}
